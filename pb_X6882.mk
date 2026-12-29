@@ -8,10 +8,10 @@
 $(call inherit-product, device/infinix/Infinix-X6882/device.mk)
 
 # Inherit some common TWRP stuff.
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 # Product Specifics
-PRODUCT_NAME := twrp_X6882
+PRODUCT_NAME := pb_X6882
 PRODUCT_DEVICE := Infinix-X6882
 PRODUCT_BRAND := Infinix
 PRODUCT_MODEL := Infinix X6882
