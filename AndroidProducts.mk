@@ -5,7 +5,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_X6882.mk
+    $(LOCAL_DIR)/pb_X6882.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_X6882-eng
+    pb_X6882-eng
