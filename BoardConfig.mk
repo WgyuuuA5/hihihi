@@ -21,4 +21,6 @@ TARGET_INIT_VENDOR_LIB := libinit_Infinix-X6882
 TARGET_RECOVERY_DEVICE_MODULES := libinit_Infinix-X6882
 
 # TWRP Configs
-TW_DEVICE_VERSION := X6882_by_rama982
+TW_DEVICE_VERSION := X6882_by_null
+
+TW_CUSTOM_CPU_TEMP_PATH := /sys/class/thermal/thermal_zone28/temp
