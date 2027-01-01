@@ -187,3 +187,5 @@ TARGET_RECOVERY_DEVICE_MODULES := libinit_Infinix-X6882
 TW_DEVICE_VERSION := X6882_by_null
 
 TW_CUSTOM_CPU_TEMP_PATH := /sys/class/thermal/thermal_zone28/temp
+
+PB_TORCH_PATH := /sys/class/torch/torch/torch_level
