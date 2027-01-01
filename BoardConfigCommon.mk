@@ -4,10 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-COMMON_PATH := device/transsion/mt6789-common
+COMMON_PATH := device/infinix/Infinix-X6882
 
 TARGET_RECOVERY_DEVICE_DIRS := \
-    $(COMMON_PATH) \
     $(DEVICE_PATH)
 
 # Architecture

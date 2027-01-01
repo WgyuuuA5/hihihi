@@ -7,7 +7,7 @@
 DEVICE_PATH := device/infinix/Infinix-X6882
 
 # Inherit from mt6789-common
-include device/transsion/mt6789-common/BoardConfigCommon.mk
+include device/infinix/Infinix-X6882/BoardConfigCommon.mk
 
 # Assert
 TARGET_OTA_ASSERT_DEVICE := Infinix-X6882
